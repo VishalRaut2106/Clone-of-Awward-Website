@@ -15,9 +15,11 @@ const AnimetedHeaderSection = ({
 
   useGSAP(() => {
     const tl = gsap.timeline({
-      scrollTrigger: withScrollTrigger ? {
-        trigger:contextRef.current,
-      }:undefined,
+      scrollTrigger: withScrollTrigger
+        ? {
+            trigger: contextRef.current,
+          }
+        : undefined,
     });
     tl.from(contextRef.current, {
       y: "50vh",
@@ -71,4 +73,4 @@ const AnimetedHeaderSection = ({
   );
 };
 
-export default AnimetedHeaderSection;
+export default AnimatedHeaderSection;
