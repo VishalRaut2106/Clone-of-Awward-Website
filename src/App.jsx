@@ -3,6 +3,8 @@ import Hero from "./sections/Hero";
 import ServiceSummary from "./sections/ServiceSummary";
 import Services from "./sections/Services";
 import { ReactLenis } from 'lenis/react';
+import About from "./sections/About";
+import Works from "./sections/Works";
 
 function App() {
   return (
@@ -12,6 +14,11 @@ function App() {
         <Hero />
         <ServiceSummary />
        <Services />
+       <About/>
+       <Works/>
+       <section className="h-screen"/>
+       <section className="h-screen"/>
+       <section className="h-screen"/>
       </div>
     </ReactLenis>
   );
