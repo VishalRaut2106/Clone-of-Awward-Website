@@ -6,7 +6,7 @@ import { ReactLenis } from 'lenis/react';
 
 function App() {
   return (
-    <ReactLenis root>
+    <ReactLenis root className="relative w-screen min-h-screen overflow-x-auto">
       <div className="relative w-screen min-h-screen overflow-x-hidden">
         <Navbar />
         <Hero />
