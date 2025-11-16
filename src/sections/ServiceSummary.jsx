@@ -7,37 +7,29 @@ const ServiceSummary = () => {
     gsap.to("#title-service-1", {
       xPercent: 20,
       scrollTrigger: {
-        trigger: "#title-service-1",
+        target: "#title-service-1",
         scrub: true,
-        start: "top bottom",
-        end: "bottom top",
       },
     });
     gsap.to("#title-service-2", {
       xPercent: -30,
       scrollTrigger: {
-        trigger: "#title-service-2",
+        target: "#title-service-2",
         scrub: true,
-        start: "top bottom",
-        end: "bottom top",
       },
     });
     gsap.to("#title-service-3", {
       xPercent: 100,
       scrollTrigger: {
-        trigger: "#title-service-3",
+        target: "#title-service-3",
         scrub: true,
-        start: "top bottom",
-        end: "bottom top",
       },
     });
     gsap.to("#title-service-4", {
       xPercent: -100,
       scrollTrigger: {
-        trigger: "#title-service-4",
+        target: "#title-service-4",
         scrub: true,
-        start: "top bottom",
-        end: "bottom top",
       },
     });
   });
