@@ -174,7 +174,7 @@ export const socials = [
   { name: "Instagram", href: "https://www.instagram.com/vishalraut.05" },
   {
     name: "X-Twitter",
-    href: "",
+    href: "https://x.com/vishalraut2106",
   },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/vishalraut2106/" },
   { name: "GitHub", href: "https://github.com/vishalraut2106" },
